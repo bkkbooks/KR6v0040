@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0040/v1
 canonical_location: https://kanripo.org/bkk/KR6v0040/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說觀佛三昧海藏經本行品第八
   identifiers:
@@ -16,11 +16,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0040_000.yaml, hash: 'sha256:924bda6b338d52bbd238e89a0e7d1847b1864de2173f5a80ccd82df626fee425'}
-  - {seq: 1, filename: KR6v0040_001.yaml, hash: 'sha256:206ea1768c4c448eb97603a7e3039616c4438d9af9006316e20f5dc3d63f7789'}
+  - {seq: 0, filename: KR6v0040_000.yaml, hash: 'sha256:45b7be9efdd2089d06241a1720ff8f6756889b1c792971811dba84dcc4538657'}
+  - {seq: 1, filename: KR6v0040_001.yaml, hash: 'sha256:7df056990e1acf879277dbb8c3faad001ad2738bf226acf23397351b6b2c12be'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0040_000.markers.yaml, hash: 'sha256:a783bd964a49721cf8674d184d60211ed11bbdd0a8ef8cc57714f37225cebcfa'}
-  - {seq: 1, role: markers, filename: assets/KR6v0040_001.markers.yaml, hash: 'sha256:b24b0cdcfcf73cf48589fc8729e56652419cfb1a08c3db459add8ab7b8b53c3f'}
+  - {seq: 0, role: markers, filename: assets/KR6v0040_000.markers.yaml, hash: 'sha256:9740aff0d7826a24522bc602428fad576b364ad54eeea96aefeb6e0478ddc425'}
+  - {seq: 1, role: markers, filename: assets/KR6v0040_001.markers.yaml, hash: 'sha256:6c5e0d1de580121a21f0da5791358738391087a233f7f821dacd35a3f0e6c825'}
 table_of_contents:
 - ref:
     seq: 0
@@ -42,6 +42,9 @@ table_of_contents:
   label: 佛說觀佛三昧海藏經本行品第八
   type: juan
   level: 1
-hash: sha256:53384b3c6b7dd5df2d259190091a58e496ac1df3ebe5731de75a386e20fe47a2
+hash: sha256:eeebcb457934693d8554d96109b58cc652bd81c1e576b67fb9afc868191a9aef
 editions:
 - short: ZW
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
