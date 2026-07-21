@@ -19,17 +19,17 @@ metadata:
     short: ZW
 assets:
   parts:
-  - {seq: 0, filename: KR6v0040_000-ZW.yaml, hash: 'sha256:924bda6b338d52bbd238e89a0e7d1847b1864de2173f5a80ccd82df626fee425'}
+  - {seq: 0, filename: KR6v0040_000-ZW.yaml, hash: 'sha256:ff9544d6e0d26774650ef0b86d5fabef12b2fb7610a7fd93105a66edfb6325a6'}
   - {seq: 1, filename: KR6v0040_001-ZW.yaml, hash: 'sha256:206ea1768c4c448eb97603a7e3039616c4438d9af9006316e20f5dc3d63f7789'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0040_000-ZW.markers.yaml, hash: 'sha256:dcc49f39ded14c7271bb26c5fba8ced362ec15534a801fdb5c29142812f4b968'}
+  - {seq: 0, role: markers, filename: assets/KR6v0040_000-ZW.markers.yaml, hash: 'sha256:b5afd68ab64b481861c9badda17cd5eb9454ea39df979a4504fb29e98a1f4fc9'}
   - {seq: 1, role: markers, filename: assets/KR6v0040_001-ZW.markers.yaml, hash: 'sha256:33c5d26ee8a408ff4660530f7b74471e3aaa169cd26aa0d808aa25c654ab6987'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0040_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 錄文三
@@ -45,4 +45,4 @@ table_of_contents:
   label: 佛說觀佛三昧海藏經本行品第八
   type: juan
   level: 1
-hash: sha256:6fd273f392c518cbf5c424ebb295e6e0cfbaefb629a39cf3f11df9e28174ac66
+hash: sha256:9d288ce1ba25dbf1badc7e86eb13f90b764d035c0da3b5380d38926dd905b527

@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6v0040/zw/v1/juan/0
 seq: 0
-front:
+body:
   text: 録文三
   hash: sha256:0a4bf59d24a1575a38b287368f371c5fac00483d534d4642f929ef11854040b8
   markers:
   - {type: 其他, offset: 0, content: 錄文三, id: KR6v0040_ZW_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 佛說觀佛三昧海藏經本行品第八
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/ZW/ZW03/ZW03n0031c.xml
     old_id: ZW03n0031c
-hash: sha256:45b7be9efdd2089d06241a1720ff8f6756889b1c792971811dba84dcc4538657
+hash: sha256:6c26fa57f126ebb4d71529808f5952a3615f5c3308229489c3c807b93e274239
